@@ -1,0 +1,1 @@
+"I performed Data Analysis  on a laptop price dataset using Python. I used Pandas for data cleaning and preprocessing, and Matplotlib and Seaborn for data visualization. I analyzed factors such as brand, RAM, storage, and processor to understand their impact on laptop prices."
